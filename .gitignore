@@ -66,8 +66,7 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
-day_01/main
-day_02/main
+*/main
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/settings.json
